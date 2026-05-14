@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AK HOTEL</title>
+
+<style>
+
+/* NAVBAR */
+nav{
+    background:#8B0000;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h1{
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    background:url('WhatsApp Image 2026-05-13 at 1.49.22 PM.jpeg') center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+    color:white;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+}
+
+.hero h2{
+    font-size:60px;
+    color:#ffcc00;
+    text-shadow:0 0 15px red;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 30px;
+    background:linear-gradient(45deg,#ff0000,#ff6600);
+    border:none;
+    color:white;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* SECTIONS */
+section{
+    padding:60px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#8B0000;
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+    color:#b30000;
+}
+
+.card p{
+    padding:0 10px 15px;
+    color:#555;
+}
+
+/* CONTACT */
+.contact{
+    background:linear-gradient(90deg,#8B0000,#ff0000);
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>AK HOTEL</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#MENU">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h2>WELCOME TO AK HOTEL</h2>
+        <p>Best Experience</p>
+        <p style="margin-top:10px; font-size:18px;">FEEL THE TASTE!</p>
+        <button class="btn">Book Now</button>
+    </div>
+</div>
+
+<!-- MENU -->
+<section id="MENU">
+<h2>Our MENU</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="WhatsApp Image 2026-05-13 at 2.29.43 PM.jpeg">
+<h3>Parotta</h3>
+</div>
+
+<div class="card">
+<img src="Chicken-Biryani-Recipe.jpg">
+<h3>Chicken Biriyani</h3>
+</div>
+
+<div class="card">
+<img src="WhatsApp Image 2026-05-13 at 2.35.00 PM.jpeg">
+<h3>Chicken 65</h3>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p style="text-align:center; max-width:800px; margin:auto; font-size:18px; color:#444;">
+AK HOTEL - We provide the best quality food with great taste and customer satisfaction.
+</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+<h2 style="color:yellow;">Contact Us</h2>
+<p>📞 Phone: 8892168908</p>
+<p>📍 Address: Vellore Main Road, Near Tollgate, Chandanakotta, Vallam</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 AK HOTEL | All Rights Reserved
+</footer>
+
+</body>
+</html>
